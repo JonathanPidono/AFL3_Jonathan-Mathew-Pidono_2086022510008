@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Contact</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid px-0">
+    <a class="navbar-brand" href="../index.html">
+      <svg class="pixel-logo" viewBox="0 0 24 24" fill="none">
+        <rect x="2" y="2" width="8" height="8" fill="#2196f3"/>
+        <rect x="14" y="2" width="8" height="8" fill="#4fc3f7"/>
+        <rect x="2" y="14" width="8" height="8" fill="#4fc3f7"/>
+        <rect x="14" y="14" width="8" height="8" fill="#2196f3"/>
+        <rect x="8" y="8" width="8" height="8" fill="#fff"/>
+      </svg>
+      Portfolio
+    </a>
+    <button class="navbar-toggler ms-auto me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="../index.html">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+        <li class="nav-item"><a class="nav-link" href="skills.html">SKILLS</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">PROJECTS</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">CONTACT</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div style="background:var(--dark-card);border-bottom:3px solid var(--blue-mid);padding:32px 0;">
+  <div class="container">
+    <h1 class="section-title" style="font-size:clamp(16px,3vw,28px);">GET IN <span>TOUCH</span></h1>
+  </div>
+</div>
+
+<section class="section-wrap">
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-12 col-md-5">
+        <div class="mb-4">
+          <div class="section-line"></div>
+          <h2 class="section-title mb-4" style="font-size:14px;">CONTACT <span>INFO</span></h2>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-icon">✉️</div>
+          <div style="flex:1;">
+            <div class="contact-info-label">EMAIL</div>
+            <div class="contact-info-val">
+              <a href="mailto:alex@pixeldev.com" style="color:var(--blue-light);text-decoration:none;">jpidono@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-icon">📱</div>
+          <div style="flex:1;">
+            <div class="contact-info-label">PHONE</div>
+            <div class="contact-info-val">
+              <a href="tel:+6281234567890" style="color:var(--blue-light);text-decoration:none;">+62 895 3837 59898</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div style="flex:1;">
+            <div class="contact-info-label">LOCATION</div>
+            <div class="contact-info-val">Makassar, Indonesia</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-7">
+        <div class="mb-4">
+          <div class="section-line"></div>
+          <h2 class="section-title mb-4" style="font-size:14px;">SEND <span>MESSAGE</span></h2>
+        </div>
+
+        <div id="form-alert" style="display:none;margin-bottom:20px;"></div>
+
+        <form id="contact-form" class="pixel-card p-4">
+          <div class="mb-4">
+            <label for="contact-name" class="form-label">FULL NAME</label>
+            <input 
+              type="text" 
+              class="form-control" 
+              id="contact-name" 
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+
+          <div class="mb-4">
+            <label for="contact-email" class="form-label">EMAIL ADDRESS</label>
+            <input 
+              type="email" 
+              class="form-control" 
+              id="contact-email" 
+              placeholder="your.email@example.com"
+              required
+            />
+          </div>
+
+          <div class="mb-4">
+            <label for="contact-message" class="form-label">MESSAGE</label>
+            <textarea 
+              class="form-control" 
+              id="contact-message" 
+              rows="6" 
+              placeholder="Tell me about your project, idea, or inquiry..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="d-flex gap-2">
+            <button type="submit" class="btn-pixel btn-pixel-blue">SEND MESSAGE</button>
+            <button type="reset" class="btn-pixel btn-pixel-white">CLEAR</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="footer-brand">Portfolio</div>
+        <p class="footer-text">Building A Web Application that is functional with the newest technology</p>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="footer-brand" style="font-size:9px;margin-bottom:12px;">NAVIGATE</div>
+        <div>
+          <a href="../index.html" class="footer-link">HOME</a>
+          <a href="about.html" class="footer-link">ABOUT</a>
+          <a href="skills.html" class="footer-link">SKILLS</a>
+          <a href="projects.html" class="footer-link">PROJECTS</a>
+          <a href="gallery.html" class="footer-link">GALLERY</a>
+          <a href="contact.html" class="footer-link">CONTACT</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="footer-brand" style="font-size:9px;margin-bottom:12px;">FIND ME</div>
+        <div>
+          <a href="https://github.com/JonathanPidono" class="footer-link">GITHUB</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
